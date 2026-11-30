@@ -3,7 +3,7 @@ type User = {
     email: string
     name: string
 }
-export function createUser(input: any){
+export function createUser(input: User): User {
     return {
         avatar: input.avatar,
         email: input.email,
